@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOPA | Home</title>
+<style>
+:root {
+  --primary-blue: #1a365d;
+  --secondary-blue: #2d4a7c;
+  --accent-gold: #d4af37;
+  --light-gold: #f4e4b7;
+  --cream-bg: #f8f5ee;
+  --dark-text: #333;
+  --light-text: #fff;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--cream-bg);
+  color: var(--dark-text);
+  line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: var(--primary-blue);
+  color: var(--light-text);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🔹 LOGO AREA */
+.logo img {
+  width: 60px;       /* Adjust size as needed */
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--accent-gold);
+}
+
+.logo-text h1 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.logo-text p {
+  font-size: 0.8rem;
+  margin: 0;
+  opacity: 0.8;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 1rem;
+}
+
+nav a {
+  color: var(--light-text);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+nav a:hover, nav a.active {
+  background: rgba(255,255,255,0.1);
+  color: var(--accent-gold);
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  background: linear-gradient(rgba(26,54,93,0.8), rgba(26,54,93,0.9)), 
+              url('images/hero-bg.jpg') center/cover no-repeat; /* 🔹 HERO IMAGE PLACEHOLDER */
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: 1rem auto 2rem;
+}
+
+.btn {
+  background: var(--accent-gold);
+  color: var(--primary-blue);
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--light-gold);
+}
+
+/* ---------- MAIN CONTENT ---------- */
+main {
+  padding: 2rem 0;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--primary-blue);
+  margin-bottom: 2rem;
+}
+
+.section-title::after {
+  content:'';
+  display:block;
+  width:80px;
+  height:4px;
+  background:var(--accent-gold);
+  margin:10px auto;
+}
+
+/* ---------- SERVICES GRID ---------- */
+.services-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+}
+
+.service-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+  border-left: 4px solid var(--accent-gold);
+  padding: 1.5rem;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card h3 {
+  color: var(--primary-blue);
+  margin-bottom: .5rem;
+}
+
+/* 🔹 SERVICE IMAGE AREA */
+.service-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: var(--primary-blue);
+  color: var(--light-text);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">
+      <!-- 🔹 PLACE YOUR LOGO IMAGE BELOW -->
+      <img src="images/kopa-logo.png" alt="KOPA Logo">
+      <div class="logo-text">
+        <h1>Kyanamukaaka Older Persons Association</h1>
+        <p>"Strengthening Elders, Empowering Families"</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h2>Empowering Our Elders, Enriching Our Community</h2>
+  <p>KOPA is dedicated to improving the lives of senior citizens through support, advocacy, and community programs.</p>
+  <a href="about.html" class="btn">Learn More About Us</a>
+</section>
+
+<main class="container">
+  <h2 class="section-title">Our Core Programs</h2>
+
+  <div class="services-grid">
+
+    <div class="service-card">
+      <!-- 🔹 SERVICE IMAGE PLACEHOLDER -->
+      <img src="Elder-Fair-23-church-service-scaled-e1697732241241-597x1024.jpg" alt="Health and Wellness Program">
+      <h3>Health & Wellness</h3>
+      <p>Regular health check-ups and wellness education to keep our elders healthy.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="IMG_5902.jpg" alt="Income Generation Program">
+      <h3>Income Generation</h3>
+      <p>Training and support for small business ventures to promote financial independence.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="img1.jpg" alt="Advocacy and Rights Program">
+      <h3>Advocacy & Rights</h3>
+      <p>Raising awareness about elder rights and advocating for supportive policies.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 KOPA | All Rights Reserved | <a href="contact.html">Contact Us</a></p>
+</footer>
+
+</body>
+</html>

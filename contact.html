@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOPA | Contact</title>
+<style>
+:root {
+  --primary-blue:#1a365d;
+  --accent-gold:#d4af37;
+  --cream-bg:#f8f5ee;
+  --dark-text:#333;
+  --light-text:#fff;
+  --shadow:0 4px 6px rgba(0,0,0,0.1);
+}
+
+body {
+  margin:0;
+  font-family:'Segoe UI',sans-serif;
+  background:var(--cream-bg);
+  color:var(--dark-text);
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background:var(--primary-blue);
+  color:var(--light-text);
+  padding:1rem 0;
+  box-shadow:var(--shadow);
+}
+
+.container {
+  width:90%;
+  max-width:900px;
+  margin:auto;
+}
+
+.header-content {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+/* 🔹 Add an image logo */
+.logo img {
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  object-fit:cover;
+  background:var(--accent-gold);
+}
+
+.logo-text h1 {
+  font-size:1.3rem;
+  margin:0;
+}
+.logo-text p {
+  font-size:0.8rem;
+  margin:0;
+  opacity:0.8;
+}
+
+nav ul {
+  list-style:none;
+  display:flex;
+  margin:0;
+  padding:0;
+}
+nav li {margin-left:1rem;}
+nav a {
+  color:var(--light-text);
+  text-decoration:none;
+  padding:6px 10px;
+  border-radius:4px;
+}
+nav a:hover, nav a.active {
+  background:rgba(255,255,255,0.1);
+  color:var(--accent-gold);
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  background:linear-gradient(rgba(26,54,93,0.6), rgba(26,54,93,0.8)),
+             url('images/contact-hero.jpg') center/cover no-repeat; /* 🔹 Contact banner image */
+  color:white;
+  text-align:center;
+  padding:4rem 1rem;
+}
+.hero h2 {
+  font-size:2rem;
+  margin-bottom:1rem;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+main {
+  padding:2rem 0;
+}
+
+form {
+  background:white;
+  padding:1.5rem;
+  border-radius:8px;
+  box-shadow:var(--shadow);
+  margin-bottom:2rem;
+}
+
+label {
+  display:block;
+  margin-bottom:.5rem;
+  font-weight:bold;
+}
+input, textarea {
+  width:100%;
+  padding:.8rem;
+  margin-bottom:1rem;
+  border:1px solid #ccc;
+  border-radius:5px;
+  font-family:inherit;
+}
+button {
+  background:var(--accent-gold);
+  color:var(--primary-blue);
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  font-weight:bold;
+  cursor:pointer;
+}
+button:hover {background:#f4e4b7;}
+
+/* ---------- CONTACT INFO SECTION ---------- */
+.contact-info {
+  background:white;
+  border-radius:8px;
+  padding:1.5rem;
+  box-shadow:var(--shadow);
+  margin-bottom:2rem;
+}
+.contact-info h3 {
+  color:var(--primary-blue);
+}
+.contact-info p {
+  margin:.5rem 0;
+}
+.contact-info a {
+  color:var(--accent-gold);
+  text-decoration:none;
+}
+
+/* ---------- MAP SECTION ---------- */
+.map {
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  height:300px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background:var(--primary-blue);
+  color:var(--light-text);
+  text-align:center;
+  padding:2rem 1rem;
+  margin-top:3rem;
+}
+footer a {
+  color:var(--accent-gold);
+  text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">
+      <!-- 🔹 Insert your actual logo -->
+      <img src="images/kopa-logo.png" alt="KOPA Logo">
+      <div class="logo-text">
+        <h1>Kyanamukaaka Older Persons Association</h1>
+        <p>"Strengthening Elders, Empowering Families"</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- 🔹 Contact Hero Banner -->
+<section class="hero">
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you — reach out to connect, volunteer, or partner with KOPA.</p>
+</section>
+
+<main class="container">
+
+  <!-- 🔹 Contact Info Section -->
+  <div class="contact-info">
+    <h3>Get in Touch</h3>
+    <p><strong>Address:</strong> Kyanamukaaka Sub-county, Masaka District, Uganda</p>
+    <p><strong>Phone:</strong> +256 700 123 456 / +256 772 654 321</p>
+    <p><strong>Email:</strong> <a href="mailto:info@kopa.org">info@kopa.org</a></p>
+    <p><strong>Office Hours:</strong> Monday – Friday, 8:00 AM – 5:00 PM</p>
+  </div>
+
+  <!-- 🔹 Contact Form -->
+  <form>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Your name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" placeholder="your@email.com" required>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" rows="5" placeholder="Type your message..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <!-- 🔹 Embedded Map -->
+  <div class="map">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.303703801939!2d31.7383!3d-0.3543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177d885c0b7fcd9b%3A0xa67b9a2b8c3a836!2sKyanamukaaka%20Subcounty!5e0!3m2!1sen!2sug!4v1709876543210"
+      width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 KOPA | Kyanamukaaka Older Persons Association | 
+    <a href="mailto:info@kopa.org">info@kopa.org</a>
+  </p>
+</footer>
+
+</body>
+</html>

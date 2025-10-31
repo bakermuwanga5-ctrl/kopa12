@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOPA | News & Events</title>
+<style>
+:root {
+  --primary-blue: #1a365d;
+  --accent-gold: #d4af37;
+  --cream-bg: #f8f5ee;
+  --dark-text: #333;
+  --light-text: #fff;
+  --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--cream-bg);
+  color: var(--dark-text);
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: var(--primary-blue);
+  color: var(--light-text);
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🔹 Logo image area */
+.logo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--accent-gold);
+}
+
+.logo-text h1 {
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.logo-text p {
+  font-size: 0.8rem;
+  margin: 0;
+  opacity: 0.8;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-left: 1rem;
+}
+
+nav a {
+  color: var(--light-text);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+nav a:hover, nav a.active {
+  background: rgba(255,255,255,0.1);
+  color: var(--accent-gold);
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  background: linear-gradient(rgba(26,54,93,0.7), rgba(26,54,93,0.9)),
+              url('images/news-hero.jpg') center/cover no-repeat; /* 🔹 Hero image placeholder */
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- MAIN SECTION ---------- */
+main {
+  padding: 3rem 0;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--primary-blue);
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--accent-gold);
+  margin: 10px auto;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+/* 🔹 News Image Area */
+.card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  color: var(--primary-blue);
+}
+
+.date {
+  color: var(--accent-gold);
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background: var(--primary-blue);
+  color: var(--light-text);
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">
+      <!-- 🔹 Place your logo image below -->
+      <img src="images/kopa-logo.png" alt="KOPA Logo">
+      <div class="logo-text">
+        <h1>Kyanamukaaka Older Persons Association</h1>
+        <p>"Strengthening Elders, Empowering Families"</p>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="news.html" class="active">News</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- 🔹 Hero Banner -->
+<section class="hero">
+  <h2>Latest News & Events</h2>
+  <p>Stay updated with KOPA’s recent activities, community programs, and outreach initiatives.</p>
+</section>
+
+<main class="container">
+  <div class="news-grid">
+
+    <div class="card">
+      <!-- 🔹 Image placeholder -->
+      <img src="images/health-camp.jpg" alt="Senior Citizens Health Camp">
+      <div class="date">October 2025</div>
+      <h3>Senior Citizens Health Camp</h3>
+      <p>Over 100 elders received free medical check-ups and counselling at our annual wellness outreach.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/workshop.jpg" alt="Income-Generation Workshop">
+      <div class="date">August 2025</div>
+      <h3>Income-Generation Workshop</h3>
+      <p>Participants learned how to create small businesses using local resources like crafts and agriculture.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/elder-abuse-day.jpg" alt="World Elder Abuse Awareness Day">
+      <div class="date">June 2025</div>
+      <h3>KOPA Marks World Elder Abuse Awareness Day</h3>
+      <p>A community awareness march and radio talk show were held to advocate for elder rights and protection.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 KOPA | All Rights Reserved | <a href="contact.html">Contact Us</a></p>
+</footer>
+
+</body>
+</html>
